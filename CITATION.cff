@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these reruns, please cite them as below, and cite Aoki & Ghaffarzadegan (2026) for the original experiment and code."
+title: "AI policymakers on open-weight models: what changes when the model and the averaging rule change"
+authors:
+  - family-names: Golchin
+    given-names: Omid
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/omidgolchin/policymaker-agents-open-weights"
+references:
+  - type: article
+    title: "AI Agents as Policymakers in Simulated Epidemics"
+    authors:
+      - family-names: Aoki
+        given-names: G.
+      - family-names: Ghaffarzadegan
+        given-names: N.
+    year: 2026
+    url: "https://arxiv.org/abs/2601.04245"

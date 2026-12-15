@@ -1,10 +1,6 @@
 # AI policymakers on open-weight models: what changes when the model and the averaging rule change
 
-Inspired by Aoki, G. & Ghaffarzadegan, N. (2026). *AI Agents as Policymakers in Simulated Epidemics.* arXiv:2601.04245. https://arxiv.org/abs/2601.04245
-
-By Omid Golchin
-
-This repository reruns the experiment of Aoki & Ghaffarzadegan, *AI Agents as Policymakers in Simulated Epidemics* (2026), using the authors' own public code and their prompts unchanged, with two open-weight models in place of the original model: Qwen3-8B and Mistral-7B-Instruct-v0.3. In the experiment, an LLM mayor sets a weekly restriction level (0–100) in a simulated SEIR epidemic, predicts cases, and explains its decision; in the Ensemble setups, ten answers per decision are combined into one. Each setup was run 10 times per world, and every effect below is reported with a run-to-run interval.
+This repository reruns the experiment of Aoki & Ghaffarzadegan, *AI Agents as Policymakers in Simulated Epidemics* (2026, [arXiv:2601.04245](https://arxiv.org/abs/2601.04245)), using the authors' own public code and their prompts unchanged, with two open-weight models in place of the original model: Qwen3-8B and Mistral-7B-Instruct-v0.3. In the experiment, an LLM mayor sets a weekly restriction level (0–100) in a simulated SEIR epidemic, predicts cases, and explains its decision; in the Ensemble setups, ten answers per decision are combined into one. Each setup was run 10 times per world, and every effect below is reported with a run-to-run interval.
 
 The headline: **the effects depend on the model and on how the answers are combined.**
 
@@ -152,6 +148,10 @@ For the median arm: `--agent-types ensemble` and `--aggregations median`.
 
 Analysis: `scripts/analysis.py` rebuilds `ANALYSIS.md`; `scripts/make_charts.py` rebuilds both charts (and asserts the GPT-5 nano reference values before drawing).
 
+## Citation
+
+Please cite Aoki & Ghaffarzadegan (2026) for the experiment and its code. To cite these reruns, see `CITATION.cff`.
+
 ## Licence
 
 This repository's own code and text are MIT — see `LICENSE`. The authors' code is theirs, also MIT, with their notice preserved; provenance and licences for every input are in `DATA_SOURCES.md`.
@@ -163,6 +163,7 @@ This repository's own code and text are MIT — see `LICENSE`. The authors' code
 - `DEVIATIONS.md` — every departure from the frozen design, numbered.
 - `MODEL_SETUP.md` — exact model checkpoints, revisions and serving setups.
 - `DATA_SOURCES.md` — where every input came from.
+- `CITATION.cff` — how to cite this repository.
 - `results_openweights/` — per-model results and checks summaries (Qwen3, Mistral, released GPT-5 nano reference).
 - `figures/` — the two charts (SVG, with PNG copies).
 - `adapter/` — the observe-only call-logging adapter used in the runs.
