@@ -148,6 +148,8 @@ For the median arm: `--agent-types ensemble` and `--aggregations median`.
 
 Analysis: `scripts/analysis.py` rebuilds `ANALYSIS.md`; `scripts/make_charts.py` rebuilds both charts (and asserts the GPT-5 nano reference values before drawing).
 
+Not included: the per-call logs (`results_openweights/*_calls.jsonl`, about 46,000 calls in all), which the CHECKS files summarise, and the authors' repository, which `ANALYSIS.md` cites under `upstream/authors-repo/`. Clone the authors' code from the link in `DATA_SOURCES.md` to that path to rerun against it.
+
 ## Citation
 
 Please cite Aoki & Ghaffarzadegan (2026) for the experiment and its code. To cite these reruns, see `CITATION.cff`.
